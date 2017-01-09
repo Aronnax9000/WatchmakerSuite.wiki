@@ -25,3 +25,17 @@ The Watchmaker Morph API defines Java classes and interfaces that are used to de
 * Genome - An abstract data structure that can be customized to represent the collection of "genes" which make up the genome of the biomorph. Genomes are copied and then mutated to produce offspring genomes.
 * Mutagen - A mutagen "visits" a genome in order to make changes to it.
 * MorphConfig - A MorphConfig object represents a particular variety of morph, with methods to create new Morphs, and to obtain references to the Mutagen object which is responsible for mutating morph genomes.
+
+## Morph Types
+
+### Monochrome biomorphs
+(Main article: [Monochrome biomorphs])
+
+### Colour biomorphs
+(Main article: [Colour biomorphs])
+
+### Snails (aka Conchomorphs)
+(Main article: [Snails])
+
+### Arthromorphs
+(Main article: [Arthromorphs])
