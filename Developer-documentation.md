@@ -29,13 +29,13 @@ The Watchmaker Morph API defines Java classes and interfaces that are used to de
 ## Morph Types
 
 ### Monochrome biomorphs
-(Main article: [Monochrome biomorphs])
+(Main article: [[Monochrome biomorphs]])
 
 ### Colour biomorphs
-(Main article: [Colour biomorphs])
+(Main article: [[Colour biomorphs]])
 
 ### Snails (aka Conchomorphs)
-(Main article: [Snails])
+(Main article: [[Snails]])
 
 ### Arthromorphs
-(Main article: [Arthromorphs])
+(Main article: [[Arthromorphs]])
