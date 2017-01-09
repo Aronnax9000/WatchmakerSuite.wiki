@@ -1,4 +1,4 @@
-# watchmaker Developer Information
+# Watchmaker Suite Developer Information
 
 ## Build environment
 
