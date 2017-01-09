@@ -8,7 +8,7 @@
         chromosome = array[1..9] of Integer;
         person = record
             gene: chromosome;
-	    dgene: array[1..10] of SwellType;
+            dgene: array[1..10] of SwellType;
             SegNoGene: Integer;
             SegDistGene: Integer;
             CompletenessGene: CompletenessType;
