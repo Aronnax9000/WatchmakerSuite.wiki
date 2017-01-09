@@ -18,7 +18,7 @@
             mutprobgene: Integer;
         end;
 
-The Monochrome biomorph genome starts of an array of nine genes, called "Gene 1" through "Gene 9", each of which has an accompanying "gradient" gene of SwellType, which can be one of Shrink, Same, or Swell.
+The Monochrome biomorph genome starts with an array of nine genes, called "Gene 1" through "Gene 9", each of which has an accompanying "gradient" gene of SwellType, which can be one of Shrink, Same, or Swell.
 
 SegNoGene is a plain integer.
 
