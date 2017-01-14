@@ -1,5 +1,9 @@
 # Watchmaker Suite Developer Information
 
+## Watchmaker Suite Pascal Sources (Second Edition)
+
+(Main article: [[Watchmaker Pascal Source Second Edition]])
+
 ## Build environment
 
 Watchmaker Suite is written in Java with source level compliance set to 1.6 ("Java 6"). The application has no library dependencies outside the Java standard API. 
