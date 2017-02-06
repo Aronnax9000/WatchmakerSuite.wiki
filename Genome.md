@@ -5,6 +5,8 @@ In nature, the genome of a living cell is recorded in the cell's DNA: long chain
 
 The fact that the genome's information content is fundamentally digital means that it is easy to produce faithful copies of any genome, not only in the form of a copied DNA molecule in a living cell which is about to divide, but in any form whatever, including the storage media and memory of computers.
 
+Though devised by analogy with the genomes of living cells, biomorph genomes are more than analogs of genomes from the living world: the fact that both are comprised purely of information makes a biomorph genomes true cousins of living genomes, in a purely mathematical sense.  
+
 # Classic Watchmaker Genomes
 
 In three of the classic watchmaker biomorph species ([[monochrome biomorph|Monochrome biomorph]], [[colour biomorph|Colour biomorph]], and [[conchomorph|Concomorph (Snail)]], the genomes are fixed-length ordered linear lists of genes. Monochrome biomorphs have 16 such genes, colour biomorphs add 12 for a total of 28 genes, and conchomorphs have 4.
