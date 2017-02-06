@@ -1,6 +1,6 @@
 # Program Modes
 
-The illustrations of monochrome biomorphs in the [[User Guide]] introduction and [[the other original species of biomorphs|Different Species of Biomorph]] in the previous chapter show the Watchmaker program in [[Breeding mode]]. The program has several other modes which allow us to explore different aspects of biomorph biology and evolution. Not every mode was supported in every one of the original four Blind Watchmaker programs.
+The illustrations of monochrome biomorphs in the [[User Guide]] introduction and [[the other original species of biomorphs|Different Species of Biomorph]] in the previous chapter show the Watchmaker program in [[Breeding mode]]. The program has several other modes which allow us to explore different aspects of biomorph biology and evolution. Not every mode was supported in every one of the original four Blind Watchmaker programs. The present work on the [[WatchmakerSuite (Java)]] reference implementation of Blind Watchmaker aims to provide every mode to every species of biomorph, though the implementation of a particular mode may prove too difficult to be practical, or not meaningful, for a particular species of biomorph.
 
 [[Engineering mode]] allows us to make changes to a biomorph's genes, and to see, in real time, the effects that our changes to the genome have on the body of the biomorph grown from the new gene values. 
 
