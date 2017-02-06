@@ -19,7 +19,7 @@ The Watchmaker program allows us to 'breed' biomorphs, by selecting one of the o
 
 ![3x3 Monochrome Biomorphs Breeding Grid](https://aronnax9000.github.io/WatchmakerSuite/img/MonoBreed3x3Generation2.png)
 
-Each offspring resembles its parent because it is 'grown' from a set of 'genes' copied faithfully from the parent's genes. After they are copied, the program randomly selects one or more of the genes and applies a 'mutation', a random change to the gene's numeric value. Here is the genome for the parent biomorph in the first generation again, followed by the genome for the offspring we selected to be the parent of the next generation. Other mutations have taken place in genes 4, 5, 7, and 8.
+Each offspring resembles its parent because it is 'grown' from a set of 'genes' copied faithfully from the parent's genes. After they are copied, the program randomly selects one or more of the genes and applies a 'mutation', a random change to the gene's numeric value. Here is the genome for the parent biomorph in the first generation again, followed by the genome for the offspring we selected to be the parent of the next generation. 
 
 ![3x3 Monochrome Biomorphs Breeding Grid](https://aronnax9000.github.io/WatchmakerSuite/img/MonoGenomeGeneration1.png)
 
