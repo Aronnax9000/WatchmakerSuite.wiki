@@ -1,12 +1,12 @@
 # Program Modes
 
-The illustrations of monochrome biomorphs in the [[User Guide]] introduction and [[the other original species of biomorphs|Different Species of Biomorph]] in the previous chapter show the Watchmaker program in [[Breeding mode]]. The program has several other modes which allow us to explore different aspects of biomorph biology and evolution. 
+The illustrations of monochrome biomorphs in the [[User Guide]] introduction and [[the other original species of biomorphs|Different Species of Biomorph]] in the previous chapter show the Watchmaker program in [[Breeding mode]]. The program has several other modes which allow us to explore different aspects of biomorph biology and evolution. Not every mode was supported in every one of the original four Blind Watchmaker programs.
 
 [[Engineering mode]] allows us to make changes to a biomorph's genes, and to see, in real time, the effects that our changes to the genome have on the body of the biomorph grown from the new gene values. 
 
 [[Pedigree mode]] allows us to construct a 'family tree' of biomorphs, starting with a single parent. Multiple generations of offspring are shown in the same view, with lines indicating the relationship between parent and offspring.
 
-[[Triangle mode]] takes any three biomorphs we choose, and presents them as the vertices of a triangle. We can create offspring that are hybrids of the genome of the three biomorphs, with the genes of the offspring calculated as an average of the genes of the three biomorphs at the vertices of the triangle, based on their relative distances to the offspring. This mode lets us visualise a conceptual space of biomorphs, where physical distance is related to the degree of genetic difference between biomorphs.
+[[Triangle mode]] takes any three biomorphs we choose, and presents them as the vertices of a triangle. We can create offspring that are hybrids of the genome of the three biomorphs, with the genes of the offspring calculated as an average of the genes of the three biomorphs at the vertices of the triangle, based on their relative distances to the offspring. This mode lets us visualise a conceptual space of biomorphs, where physical distance is related to the degree of genetic difference between biomorphs. The Arthromorph genome is a particularly difficult genome to triangle, since its genome can have an arbitrarily shaped tree structure, making a straightforward 'averaging' of two or more differently-shaped Arthromorph genomes a non-obvious task.
 
 Each of the biomorphs in the program keeps track of its parent and its offspring. We can choose to record a lineage of biomorphs, called a [[Fossil record]] which we then populate via the breeding and/or pedigree modes. At any time, we can view the fossil record, exploring the ancestry of the newest biomorph back through the generations to its original parent biomorph.
 
