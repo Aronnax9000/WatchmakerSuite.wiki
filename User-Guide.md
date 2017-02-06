@@ -45,7 +45,7 @@ Finally, Dawkins created 'snail biomorphs', or 'conchomorphs'. These biomorphs r
 
 The above illustrations show the Watchmaker program in 'breeding' mode. The program has several other modes which allow us to explore different aspects of biomorph biology and evolution. 
 
-'Engineering' mode allows us to make changes to a biomorph's genes, and to see, in real time, the effects that our changes to the genome have on the body of the biomorph grown from the new gene values. 
+[['Engineering' mode]|Engineering mode]] allows us to make changes to a biomorph's genes, and to see, in real time, the effects that our changes to the genome have on the body of the biomorph grown from the new gene values. 
 
 'Pedigree' mode allows us to construct a 'family tree' of biomorphs, starting with a single parent. Multiple generations of offspring are shown in the same view, with lines indicating the relationship between parent and offspring.
 
