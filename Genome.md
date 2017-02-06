@@ -9,6 +9,6 @@ Though devised by analogy with the genomes of living cells, biomorph genomes are
 
 # Classic Watchmaker Genomes
 
-In three of the classic watchmaker biomorph species ([[monochrome biomorph|Monochrome biomorph]], [[colour biomorph|Colour biomorph]], and [[conchomorph|Concomorph (Snail)]], the genomes are fixed-length ordered linear lists of genes. Monochrome biomorphs have 16 such genes, colour biomorphs add 12 for a total of 28 genes, and conchomorphs have 4.
+In three of the classic watchmaker biomorph species ([[monochrome biomorph|Monochrome biomorph]], [[colour biomorph|Colour biomorph]], and [[conchomorph|Concomorph (Snail)]]), the genomes are fixed-length ordered linear lists of genes. Monochrome biomorphs have 16 such genes, colour biomorphs add 12 for a total of 28 genes, and conchomorphs have 4.
 
 [[Arthromorphs]] have an infinitely variable number of genes: individual genes, or whole sequences of them, can be duplicated or deleted by mutations in the genome. Arthromorph genes are called 'atoms', and are arranged in an ordered binary tree where each atom keeps track of its first offspring and its next sibling.
