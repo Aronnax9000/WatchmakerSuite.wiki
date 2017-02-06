@@ -25,4 +25,4 @@ Each offspring resembles its parent because it is 'grown' from a set of 'genes' 
 
 ![3x3 Monochrome Biomorphs Breeding Grid](https://aronnax9000.github.io/WatchmakerSuite/img/MonoGenomeGeneration2.png)
 
-
+If we compare the two genomes closely, we can see several differences, mutations introduced by the program. For example, the second gene has changed from a value of -20 in the parent to a value of -25 in its offspring.
