@@ -31,6 +31,6 @@ If we compare the two genomes closely, we can see several differences, mutations
 
 The biomorphs presented above are more specifically called 'monochrome biomorphs', the first of the four original kinds, or 'species' of biomorph developed by Richard Dawkins. The others are 'colour biomorphs', 'arthromorphs', and 'snails' (also called 'conchomorphs'.) Each of these species comes with its own kind of genome. Colour biomorphs have the same genes as Monochrome biomorphs, plus additional genes for color and the primitive geometric shapes which comprise colour biomorph bodies. Here is a litter of colour biomorphs, together with their parent.
 
-![3x3 Monochrome Biomorphs Breeding Grid](https://aronnax9000.github.io/WatchmakerSuite/img/MonoGenomeGeneration2.png)
+![3x3 Monochrome Biomorphs Breeding Grid](https://aronnax9000.github.io/WatchmakerSuite/img/Colour3x3.png)
 
 
