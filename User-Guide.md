@@ -1,4 +1,4 @@
-Introduction to Blind Watchmaker
+# Introduction to Blind Watchmaker
 
 <em>Portions of this text are adapted from the books and television programs ''The Blind Watchmaker'', ''Climbing Mount Improbable'', and ''Growing Up in the Universe'', Copyright Richard Dawkins and used by permission.</em>
 
@@ -26,3 +26,11 @@ Each offspring resembles its parent because it is 'grown' from a set of 'genes' 
 ![3x3 Monochrome Biomorphs Breeding Grid](https://aronnax9000.github.io/WatchmakerSuite/img/MonoGenomeGeneration2.png)
 
 If we compare the two genomes closely, we can see several differences, mutations introduced by the program. For example, the second gene has changed from a value of -20 in the parent to a value of -25 in its offspring. Other mutations have taken place in genes 4, 5, 6 and 7.
+
+# Different Species of Biomorph
+
+The biomorphs presented above are more specifically called 'monochrome biomorphs', the first of the four original kinds, or 'species' of biomorph developed by Richard Dawkins. The others are 'colour biomorphs', 'arthromorphs', and 'snails' (also called 'conchomorphs'.) Each of these species comes with its own kind of genome. Colour biomorphs have the same genes as Monochrome biomorphs, plus additional genes for color and the primitive geometric shapes which comprise colour biomorph bodies. Here is a litter of colour biomorphs, together with their parent.
+
+![3x3 Monochrome Biomorphs Breeding Grid](https://aronnax9000.github.io/WatchmakerSuite/img/MonoGenomeGeneration2.png)
+
+
