@@ -21,9 +21,9 @@ The Watchmaker program allows us to 'breed' biomorphs, by selecting one of the o
 
 Each offspring resembles its parent because it is 'grown' from a set of 'genes' copied faithfully from the parent's genes. After they are copied, the program randomly selects one or more of the genes and applies a 'mutation', a random change to the gene's numeric value. Here is the genome for the parent biomorph in the first generation again, followed by the genome for the offspring we selected to be the parent of the next generation. 
 
-![3x3 Monochrome Biomorphs Breeding Grid](https://aronnax9000.github.io/WatchmakerSuite/img/MonoGenomeGeneration1.png)
+![Monochrome biomorph parent genome](https://aronnax9000.github.io/WatchmakerSuite/img/MonoGenomeGeneration1.png)
 
-![3x3 Monochrome Biomorphs Breeding Grid](https://aronnax9000.github.io/WatchmakerSuite/img/MonoGenomeGeneration2.png)
+![Monochrome biomorph offspring genome](https://aronnax9000.github.io/WatchmakerSuite/img/MonoGenomeGeneration2.png)
 
 If we compare the two genomes closely, we can see several differences, mutations introduced by the program. For example, the second gene has changed from a value of -20 in the parent to a value of -25 in its offspring. Other mutations have taken place in genes 4, 5, 6 and 7.
 
@@ -36,3 +36,8 @@ The biomorphs presented above are more specifically called 'monochrome biomorphs
 Arthromorphs are named because of their resemblance to real arthropods, such as insects. Arthromorph genomes contain a variable number of genes, which can increase by 'duplication' mutations, and decrease by 'deletion' mutations. Such mutations occur in real living things. A duplicated gene may result in an animal's body having a greater number of segments in segmented structures, such as legs, or the overall plan of the body itself. Here is a litter of arthromorphs.
 
 ![Arthromorphs Breeding Grid](https://aronnax9000.github.io/WatchmakerSuite/img/Arthromorphs5x3.png)
+
+Finally, Dawkins created 'snail biomorphs', or 'conchomorphs'. These biomorphs resemble the shells of molluscs such as snails and bivalves. Here is a litter of conchomorphs.
+
+
+![Conchomorphs Breeding Grid](https://aronnax9000.github.io/WatchmakerSuite/img/ConchoMorphs.png)
