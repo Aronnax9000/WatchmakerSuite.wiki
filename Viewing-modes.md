@@ -1,6 +1,6 @@
 # Program Modes
 
-The above illustrations show the Watchmaker program in [[Breeding mode]]. The program has several other modes which allow us to explore different aspects of biomorph biology and evolution. 
+The illustrations of monochrome biomorphs in the [[User Guide]] introduction and [[the other original species of biomorphs|Different Species of Biomorph]] in the previous chapter show the Watchmaker program in [[Breeding mode]]. The program has several other modes which allow us to explore different aspects of biomorph biology and evolution. 
 
 [[Engineering mode]] allows us to make changes to a biomorph's genes, and to see, in real time, the effects that our changes to the genome have on the body of the biomorph grown from the new gene values. 
 
@@ -10,3 +10,4 @@ The above illustrations show the Watchmaker program in [[Breeding mode]]. The pr
 
 Each of the biomorphs in the program keeps track of its parent and its offspring. We can choose to record a lineage of biomorphs, called a [[Fossil record]] which we then populate via the breeding and/or pedigree modes. At any time, we can view the fossil record, exploring the ancestry of the newest biomorph back through the generations to its original parent biomorph.
 
+[[Album mode]] allows us to collect our favorite biomorphs into a gallery, or album, which can be exported to persistent formats such as image files, as well as Watchmaker's own native data formats for biomorph genomes. You can also use album mode to import saved biomorphs from previous sessions, and biomorphs saved from other instances of the program. 
