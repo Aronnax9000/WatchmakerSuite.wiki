@@ -26,4 +26,4 @@ In Snails/unit_snail_types.pas:
 
 ## WatchmakerSuite (Java)
 
-The conchomorph genome is specified as the class [SnailGenome], the javadoc for which can be found here: (https://aronnax9000.github.io/WatchmakerSuite/javadoc/WatchmakerDawkinsSnails/net/richarddawkins/watchmaker/morphs/concho/genome/SnailGenome.html)
+The conchomorph genome is specified as the class [SnailGenome](https://aronnax9000.github.io/WatchmakerSuite/javadoc/WatchmakerDawkinsSnails/net/richarddawkins/watchmaker/morphs/concho/genome/SnailGenome.html).
