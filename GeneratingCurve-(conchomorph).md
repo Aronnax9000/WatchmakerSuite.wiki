@@ -1,0 +1,1 @@
+![ConchomorphGeneratingCurvesDawkins1993](https://aronnax9000.github.io/WatchmakerSuite/img/ConchomorphGeneratingCurvesDawkins1993.png)
