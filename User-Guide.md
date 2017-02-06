@@ -2,7 +2,7 @@
 
 <em>Portions of this text are adapted from the books and television programs ''The Blind Watchmaker'', ''Climbing Mount Improbable'', and ''Growing Up in the Universe'', Copyright Richard Dawkins and used by permission.</em>
 
-Evolution, the process by which new species arise from common ancestors, ordinarily happens very slowly, so that we may not be able to see the effects of evolution in a single human lifetime. But we can imitate evolution on the computer, speeding up the process so that we can see evolution happening very quickly. The Blind Watchmaker suite of programs by Richard Dawkins does this using creatures called "biomorphs."
+Evolution, the process by which new species arise from common ancestors, ordinarily happens very slowly, so that we may not be able to see the effects of evolution in a single human lifetime. But we can imitate evolution on the computer, speeding up the process so that we can see evolution happening very quickly. The Blind Watchmaker suite of programs by Richard Dawkins does this using creatures called "biomorphs." (There was originally only one species of biomorph, now called '[[monochrome biomorphs|Monochrome biomorph]]', and it is this monochrome species which we will use for the following examples.)
 
 ![3x3 Monochrome Biomorphs Breeding Grid](https://aronnax9000.github.io/WatchmakerSuite/img/MonoBreed3x3.png)
 
