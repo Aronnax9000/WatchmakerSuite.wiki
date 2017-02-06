@@ -15,7 +15,7 @@ Handedness is defined as an integer range from -1..1 in the file Snails/Global, 
 
 # Pascal Second Edition
 
-The definition is identical to that of the original Pascal source, and occurs in unit_snail_types.pas:
+The definition is identical to that of the original Pascal source, and occurs in Snails/unit_snail_types.pas:
 
 	person = record
 			WOpening, DDisplacement, SShape, TTranslation: real;
