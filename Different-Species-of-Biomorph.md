@@ -1,5 +1,3 @@
-# Different Species of Biomorph
-
 The biomorphs presented in the introduction to the [[User Guide]] are more specifically called 'monochrome biomorphs', the first of the four original 'species' of biomorph developed by Richard Dawkins. The others are 'colour biomorphs', 'arthromorphs', and 'snails' (also called 'conchomorphs'.) Each of these species comes with its own kind of genome.
 
 ## [[Monochrome biomorph]]
