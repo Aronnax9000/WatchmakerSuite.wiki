@@ -13,4 +13,10 @@ It is defined identically in Common_Exhibition.p in the Colour Watchmaker source
 
 # WatchmakerSuite (Java)
 
-In WatchmakerSuite (Java) SwellType is an enum. It is defined by the SwellType class.
+In WatchmakerSuite (Java) SwellType is an enum. It is defined by the [SwellType enum](https://aronnax9000.github.io/WatchmakerSuite/javadoc/Watchmaker/net/richarddawkins/watchmaker/morphs/mono/genome/type/SwellType.html).
+
+    package net.richarddawkins.watchmaker.morphs.mono.genome.type;
+
+    public enum SwellType {
+	Swell, Same, Shrink
+    }
