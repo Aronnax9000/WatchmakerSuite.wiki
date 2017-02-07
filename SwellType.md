@@ -3,6 +3,7 @@ SwellType is a custom gene data type, used by the [[monochrome biomorph genome|M
 # Original Pascal Source
 
 In 'Monochrome WatchMaker/Globals', SwellType is defined like this:
+
     type
         SwellType = (Swell, Same, Shrink);
 
