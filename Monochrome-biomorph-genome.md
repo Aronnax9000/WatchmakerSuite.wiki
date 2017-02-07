@@ -30,17 +30,7 @@ Each SwellType value applies to one integer gene: from Gene 1 through 9, with th
 
 ## Pascal Second Edition
 
-In Monochrome/unit_globals.pas:
-
-		person = record
-				gene: chromosome;
-				dgene: array[1..10] of SwellType;
-				SegNoGene: Integer;
-				SegDistGene: Integer;
-				CompletenessGene: CompletenessType;
-				SpokesGene: SpokesType;
-				tricklegene, mutsizegene, mutprobgene: Integer;
-			end;  
+In Monochrome/unit_globals.pas, the definition is unchanged from the original Pascal source above.
 
 ## WatchmakerSuite (Java)
 
