@@ -1,4 +1,4 @@
-SwellType is a custom gene data type used by [[monochrome|Monochrome biomorph]] and [colour|Colour biomorph]] biomorphs.
+SwellType is a custom gene data type, used by the [[monochrome biomorph genome|Monochrome biomorph genome]] and its subclass, the [colour biomorph genome|Colour biomorph genome]].
 
 # Original Pascal Source
 
