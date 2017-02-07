@@ -47,3 +47,21 @@ In Monochrome/unit_globals.pas:
 In the Java reference implementation of Blind Watchmaker, the class [MonochromeGenome](https://aronnax9000.github.io/WatchmakerSuite/javadoc/WatchmakerDawkinsMono/net/richarddawkins/watchmaker/morphs/mono/genome/MonochromeGenome.html) defines the
 monochrome biomorph genome. Its toGeneArray() method returns the genes in order:
 
+        Gene[] theGenes = new Gene[16];
+
+        theGenes[0] = gene1;
+        theGenes[1] = gene2;
+        theGenes[2] = gene3;
+        theGenes[3] = gene4;
+        theGenes[4] = gene5;
+        theGenes[5] = gene6;
+        theGenes[6] = gene7;
+        theGenes[7] = gene8;
+        theGenes[8] = gene9;
+        theGenes[9] = segNoGene;
+        theGenes[10] = segDistGene;
+        theGenes[11] = completenessGene;
+        theGenes[12] = spokesGene;
+        theGenes[13] = trickleGene;
+        theGenes[14] = mutSizeGene;
+        theGenes[15] = mutProbGene;
