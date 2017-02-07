@@ -18,5 +18,5 @@ In WatchmakerSuite (Java) SwellType is an enum. It is defined by the [SwellType 
     package net.richarddawkins.watchmaker.morphs.mono.genome.type;
 
     public enum SwellType {
-	Swell, Same, Shrink
+        Swell, Same, Shrink
     }
