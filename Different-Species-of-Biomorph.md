@@ -1,6 +1,14 @@
 # Different Species of Biomorph
 
-The biomorphs presented in the introduction to the [[User Guide]] are more specifically called 'monochrome biomorphs', the first of the four original 'species' of biomorph developed by Richard Dawkins. The others are 'colour biomorphs', 'arthromorphs', and 'snails' (also called 'conchomorphs'.) Each of these species comes with its own kind of genome. Colour biomorphs have the same genes as Monochrome biomorphs, plus additional genes for color and the primitive geometric shapes which comprise colour biomorph bodies. Here is a litter of colour biomorphs, together with their parent.
+The biomorphs presented in the introduction to the [[User Guide]] are more specifically called 'monochrome biomorphs', the first of the four original 'species' of biomorph developed by Richard Dawkins. The others are 'colour biomorphs', 'arthromorphs', and 'snails' (also called 'conchomorphs'.) Each of these species comes with its own kind of genome.
+
+## Monochrome biomorphs
+
+Here are the original species of biomorph, the monochrome biomorphs. The screenshot is from page 1 of the [[saved animals|Saved animals]] album '[[Exhbition zoo]]', and the biomorphs in it were bred and selected by Richard Dawkins:
+
+![Some monochrome biomorphs](https://aronnax9000.github.io/WatchmakerSuite/img/MonochromeAlbumExhibitionZooPage1.png)
+
+Colour biomorphs have the same genes as Monochrome biomorphs, plus additional genes for color and the primitive geometric shapes which comprise colour biomorph bodies. Here is a litter of colour biomorphs, together with their parent.
 
 ![Colour Biomorphs Breeding Grid](https://aronnax9000.github.io/WatchmakerSuite/img/Colour3x3.png)
 
