@@ -1,6 +1,4 @@
-# Handedness (conchomorph)
-
-Handedness is a gene possessed by [[conchomorphs|Conchomorph (Snail)]] in Blind Watchmaker. The gene can have one of two values: 'left', and 'right'.
+HandednessType is a [[custom data type|Custom data type]] possessed by [[conchomorphs|Conchomorph (Snail)]] in Blind Watchmaker. In classic [[Blind Watchmaker]], genes of this type take on one of two values: -1 or 1, corresponding to left and right handed conchomorphs (the data type's definition permits 0 as a legal value, but this value is not used by the program.) In [[WatchmakerSuite (Java)]], HandednessType is a enumeration whose two valid values are Left and Right, corresponding to the -1 and 1 values used in Blind Watchmaker.
 
 # Original Pascal Source
 
