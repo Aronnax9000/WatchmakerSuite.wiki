@@ -10,7 +10,7 @@
 							{also used in SectionTrunk to store the Overlap of segments}
 							{also used in SegmentTrunk to store the rank number of the segment}
 				NextLikeMe: Integer;		{where to look in the BoneYard for the next atom. 0 means end of chain}
-{Also used in AnimalTrunk to store Gradient gene, slightly more or less than 100.  Treat as Percentage}
+                                                                {Also used in AnimalTrunk to store Gradient gene, slightly more or less than 100.  Treat as Percentage}
 				FirstBelowMe: Integer;		{where to look in the BoneYard for the next atom. 0 means end of chain}
 			end;
 
