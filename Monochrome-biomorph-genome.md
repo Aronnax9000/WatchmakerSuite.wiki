@@ -6,12 +6,40 @@ In 'Monochrome WatchMaker/Globals', the monochrome biomorph genome is defined as
     TYPE
 
         chromosome = ARRAY[1..9] OF Integer;
-	
         SwellType = (Swell, Same, Shrink);
-
         CompletenessType = (Single, Double);
-
         SpokesType = (NorthOnly, NSouth, Radial);
+
+## Serialization Format
+
+The original version of Blind Watchmaker ran on the Classic Mac platform, where enumerated type values
+were serialized as a single byte (0-based), INTEGER types were serialized as two bytes in little-endian order. The following code is taken from the XCode Pascal part of Monochrome Watchmaker, as part of its
+serialization routine, which must bridge the change between the little-endianness of the Classic Mac architecture and that of OS X, which began little-ended (with the PowerPC) and became big-ended (with the Intel processor changeover.)
+
+	const
+		kSwellTypeSwell = 0;
+		kSwellTypeSame = 1;
+		kSwellTypeShrink = 2;
+		kCompletenessTypeSingle = 0;
+		kCompletenessTypeDouble = 1;
+		kSpokesTypeNorthOnly = 0;
+		kSpokesTypeNSouth = 1;
+		kSpokesTypeRadial = 2;
+
+    type
+
+	chromosomeArrayDuo = ARRAY[1..9] OF arrayDuo;
+	PersonSerializer = record
+			gene: chromosomeArrayDuo;
+			dgene: ARRAY[1..10] of byte;
+			SegNoGene: arrayDuo;
+			SegDistGene: arrayDuo;
+			CompletenessGene: byte;
+			SpokesGene: byte;
+			tricklegene: arrayDuo; 
+			mutsizegene: arrayDuo;
+			mutprobgene: arrayDuo;	
+		end;
 
         person = RECORD
 			gene: chromosome;
