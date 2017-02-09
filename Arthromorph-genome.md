@@ -1,4 +1,21 @@
 
+# Original Pascal Source
+
+		AtomKind = (Free, AnimalTrunk, AnimalJoint, AnimalClaw, SectionTrunk, SectionJoint, SectionClaw, SegmentTrunk, SegmentJoint, SegmentClaw, Joint, Claw);
+		Atom = record
+				Kind: AtomKind;
+				Height: real;		{also used for Thickness of a Joint}
+				Width: real;		{also used for Length of a Joint}
+				Angle: real;		{also used in an AnimalTrunk to store the number of atoms in the animal}
+							{also used in SectionTrunk to store the Overlap of segments}
+							{also used in SegmentTrunk to store the rank number of the segment}
+				NextLikeMe: Integer;		{where to look in the BoneYard for the next atom. 0 means end of chain}
+{Also used in AnimalTrunk to store Gradient gene, slightly more or less than 100.  Treat as Percentage}
+				FirstBelowMe: Integer;		{where to look in the BoneYard for the next atom. 0 means end of chain}
+			end;
+
+# Example Genome and Phenotype
+
 ![A multi-segmented arthromorph body](https://aronnax9000.github.io/WatchmakerSuite/img/ComplexArthromorphPhenotype.png)
 
 ![A multi-segmented arthromorph genome](https://aronnax9000.github.io/WatchmakerSuite/img/ComplexArthromorphGenome.png)
