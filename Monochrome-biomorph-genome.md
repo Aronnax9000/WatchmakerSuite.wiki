@@ -10,6 +10,17 @@ In 'Monochrome WatchMaker/Globals', the monochrome biomorph genome is defined as
         CompletenessType = (Single, Double);
         SpokesType = (NorthOnly, NSouth, Radial);
 
+	person = RECORD
+			gene: chromosome;
+			dgene: ARRAY[1..10] OF SwellType;
+			SegNoGene: Integer;
+			SegDistGene: Integer;
+			CompletenessGene: CompletenessType;
+			SpokesGene: SpokesType;
+			tricklegene, mutsizegene, mutprobgene: Integer;
+		END;
+
+
 ## Serialization Format
 
 The original version of Blind Watchmaker ran on the Classic Mac platform, where enumerated type values
