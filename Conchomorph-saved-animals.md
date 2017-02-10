@@ -23,7 +23,8 @@ byte of handedness, and one byte of padding?
 
         3fd9999a 00000000 40666666 40800000 0002 0006 0080 3f800000 4082c190 01 82
 
-* Shell Album (420 bytes, 7 March 1994 20:47. Looks like 32 byte records with DGradient omitted
+* Shell Album (420 bytes, 7 March 1994 20:47. Looks like 28 byte records like the 32 byte record but
+ with DGradient omitted.
 
         28 byte records (Here's the first one broken out)
         3fd47ae1 00000000 3f99999a 40000000 0004 0005 0000 3f800000 01 14
