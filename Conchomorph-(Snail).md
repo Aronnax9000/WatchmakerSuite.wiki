@@ -4,6 +4,6 @@ The simplicity of the genome's definition, however, is deceptive. The principal 
 
 The implementation of conchomorphs in Blind Watchmaker does not breed new generating curves as mutant offspring of ancestral ones, but implementation of such an algorithm would be be relatively trivial, especially if the generating curve is represented as a sequence of connected line segments.
 
-[[Conchomorph (Snail) genome]]
-[[Conchomorph saved animals]]
+* [[Conchomorph (Snail) genome]]
+* [[Conchomorph saved animals]]
 
