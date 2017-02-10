@@ -10,7 +10,7 @@ The conchomorph genome is specified in the file Snails/Globals, line 238:
 		END;
 
 # Saved animals
-See [[main article|Conchomorph (Snail) saved animals]]
+See main article: [[Conchomorph saved animals]]
 
 # Pascal Second Edition
 
