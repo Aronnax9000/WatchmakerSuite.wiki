@@ -21,16 +21,16 @@ byte of handedness, and one byte of padding?
 # List of Saved Animals (most recent first)
 * Modified whelk (32 bytes, 2 April 1995 18:03)
 * Shell Album (420 bytes, 7 March 1994 20:47)
-* Antelope horn ()
-* Spirula
-* Large album
-* Shell album 
-* White Pacific Atys
-* Bubble
-* Solid Pupa
-* Glory of the Sea
-* Moon
-* Ivory Cone
+* Antelope horn (34 bytes, 19 January 1994 20:56)
+* Spirula (34 bytes, 17 January 1994 13:52)
+* Large album (272 bytes, 17 January 1994 12:10)
+* Shell album (102 bytes, 17 January 1994 12:05)
+* White Pacific Atys (34 bytes, 17 January 1994 11:43)
+* Bubble (34 bytes, 17 January 1994 11:23)
+* Solid Pupa (34 bytes, 17 January 1994 11:17)
+* Glory of the Sea (34 bytes, 17 January 1994 11:12)
+* Moon (34 bytes, 17 January 1994 10:55)
+* Ivory Cone (34 bytes, 17 January 1994 10:47)
 * Oyster (34 bytes, 15 January 1994 17:33)
 * SQUASHED AMMONITE (34 bytes, 14 January 1994 12:21)
 * TEST ALBUM (354 bytes, 14 January 1994 12:11)
