@@ -1,4 +1,4 @@
-A [[conchomorph|Conchomorph (Snail)]] saved animal is 34 bytes long.
+The latest version of [[Snailmaker]] saves [[conchomorphs|Conchomorph (Snail)]] as 32 byte records, though many of the older files show 34 byte records.
 
     type
 
