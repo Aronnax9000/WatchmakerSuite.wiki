@@ -20,7 +20,7 @@ byte of handedness, and one byte of padding?
 
 # List of Saved Animals (most recent first)
 * Modified whelk (32 bytes, 2 April 1995 18:03)
-* Shell Album (420 bytes, 7 March 1994 20:47)
+* Shell Album (420 bytes, 7 March 1994 20:47. Factors of 420 are 2 x 2 x 3 x 5 x 7)
 * Antelope horn (34 bytes, 19 January 1994 20:56)
 * Spirula (34 bytes, 17 January 1994 13:52)
 * Large album (8 * 34 = 272 bytes, 17 January 1994 12:10)
