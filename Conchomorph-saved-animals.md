@@ -22,11 +22,12 @@ byte of handedness, and one byte of padding?
 * Modified whelk (32 bytes, 2 April 1995 18:03)
 
         3fd9999a 00000000 40666666 40800000 0002 0006 0080 3f800000 4082c190 01 82
+        1.7      0.0      3.6      4.0      2    6    128  1.0      4.086    1
 
 * Shell Album (420 bytes, 7 March 1994 20:47. Looks like 28 byte records like the 32 byte record but
  with DGradient omitted.
 
-        28 byte records (Here's the first one broken out)
+        
         3fd47ae1 00000000 3f99999a 40000000 0004 0005 0000 3f800000 01 14
         3fa66666 00000000 3fb33333 41033333 0008 000a 0000 3f800000 01 82
         447a0000 00000000 3f99999a 3f000000 0002 0001 0000 3f800000 01 82
