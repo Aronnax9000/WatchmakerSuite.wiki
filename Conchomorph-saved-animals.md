@@ -21,11 +21,12 @@ byte of handedness, and one byte of padding?
 # List of Saved Animals (most recent first)
 * Modified whelk (32 bytes, 2 April 1995 18:03)
 
-        3fd9999a0000000040666666408000000002000600803f8000004082c1900182
+        3fd9999a 00000000 40666666 40800000 0002 0006 0080 3f800000 4082c190 01 82
 
-* Shell Album (420 bytes, 7 March 1994 20:47. Factors of 420 are 2 x 2 x 3 x 5 x 7)
+* Shell Album (420 bytes, 7 March 1994 20:47. Looks like 32 byte records with DGradient omitted
 
-        28 byte records:
+        28 byte records (Here's the first one broken out)
+        3fd47ae1 00000000 3f99999a 40000000 0004 0005 0000 3f800000 01 14
 
         3fd47ae1000000003f99999a400000000004000500003f8000000114
         3fa66666000000003fb33333410333330008000a00003f8000000182
