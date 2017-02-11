@@ -1,0 +1,1 @@
+[Free Pascal](http://www.freepascal.org/) is a free, open-source compiler for the [[Pascal]] programming language which supports the non-object oriented flavor of Macintosh Pascal embraced by Richard Dawkins in his selection of [[THINK Pascal]] as the implementation language for the [[Blind Watchmaker]] programs.
