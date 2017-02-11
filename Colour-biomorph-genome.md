@@ -2,7 +2,7 @@ The colour biomorph genome builds on the [[monochrome biomorph genome]] by intro
 
 # Original Pascal Source
 
-Unlike the "person" record definitions for the other original biomorph programs, the record for colour biomorphs contains a handle to its [[phenotype|Phenotype (bodies)]], the picture of the colour biomorph. In the other Blind Watchmaker programs, the handle to the picture is a sibling, not child, of the person record, and resides in the "Full" record type. This makes it easy for the Blind Watchmaker programs to serialize biomorph genomes (other than colour) to disk files, since the person records contain only primitive values and not pointers to complex structures.
+Unlike the "person" record definitions for the other original biomorph programs, the record for colour biomorphs contains a handle to its [[phenotype|Phenotype (bodies)]], the picture of the colour biomorph. In the other Blind Watchmaker programs, the handle to the picture is a sibling, not child, of the person record, and resides in the "Full" record type. This makes it easy for the Blind Watchmaker programs to serialize biomorph genomes (other than colour) to disk files, since the person records contain only primitive values and not pointers to complex structures. 
 
         type
                 SwellType = (Swell, Same, Shrink);
