@@ -4,3 +4,5 @@ Blind Watchmaker is a suite of four programs written by Richard Dawkins for his 
 * [[Colour Blind Watchmaker]] generates [[colour biomorphs|Colour biomorph]].
 * [[Arthromoprhs]] generates [[arthromorphs|Arthromoprh]]
 * [[Snailmaker]] generates [[conchomorphs (snails)|Conchomorph (Snail)]].
+
+Dawkins wrote the Blind Watchmaker programs for the [[Classic Macintosh]] using [[THINK Pascal]].
