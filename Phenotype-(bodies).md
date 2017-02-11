@@ -1,0 +1,1 @@
+The phenotype of a living organism is its body: the structures built from the instructions coded in the organism's [[genes|gene]].
