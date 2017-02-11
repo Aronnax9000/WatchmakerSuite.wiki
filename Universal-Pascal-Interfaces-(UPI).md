@@ -1,0 +1,1 @@
+The Universal Pascal Interfaces (UPI) were a revision of the original [[Macintosh toobox]] interfaces for the [[classic Macintosh]].
