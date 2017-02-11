@@ -1,4 +1,4 @@
-The [[monochrome biomorph|Monochrome biomorph]] [[genome|Genome]] has 16 [[genes|Gene]]. 
+The [[monochrome biomorph|Monochrome biomorph]] [[genome|Genome]] has 16 [[genes|Gene]]. The [[colour biomorph genome]] extends the monochrome genome by adding genes for color and limb geometry.
 
 ## Original Pascal Source
 In 'Monochrome WatchMaker/Globals', the monochrome biomorph genome is defined as a Pascal RECORD type called 'person'. Among 'person's field declarations are four fields of the custom data types chromosome, [[SwellType]], [[CompletenessType]], and [[SpokesType]]. The custom type definitions, and the definition of the 'person' genome record type, are as below:
