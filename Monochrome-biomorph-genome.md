@@ -10,7 +10,7 @@ In 'Monochrome WatchMaker/Globals', the monochrome biomorph genome is defined as
         CompletenessType = (Single, Double);
         SpokesType = (NorthOnly, NSouth, Radial);
 
-	person = RECORD
+        person = RECORD
 			gene: chromosome;
 			dgene: ARRAY[1..10] OF SwellType;
 			SegNoGene: Integer;
