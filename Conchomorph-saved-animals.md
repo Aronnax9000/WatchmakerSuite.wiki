@@ -1,4 +1,5 @@
-The latest version of [[Snailmaker]] saves [[conchomorphs|Conchomorph (Snail)]] as 32 byte records, though many of the older files show 34 byte records.
+The latest version of [[Snailmaker]] saves [[conchomorphs|Conchomorph (Snail)]] as 32 byte records, and the earliest 32 byte file is [[Modified whelk|Modified whelk (conchomorph)]] 
+ saved animals from January 1994 byte records.
 
     type
 
@@ -19,7 +20,7 @@ Six reals and three integers is 6 * 4 + 3 * 2 = 24 + 6 = 30. Followed by two byt
 byte of handedness, and one byte of padding?
 
 # List of Saved Animals (most recent first)
-* Modified whelk (32 bytes, 2 April 1995 18:03)
+* [[Modified whelk|Modified whelk (conchomorph)]] (32 bytes, 2 April 1995 18:03)
 
         3fd9999a 00000000 40666666 40800000 0002 0006 0080 3f800000 4082c190 01 82
         1.7      0.0      3.6      4.0      2    6    128  1.0      4.086    1
