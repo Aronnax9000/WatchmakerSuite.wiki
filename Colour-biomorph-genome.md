@@ -1,0 +1,1 @@
+The colour biomorph genome builds on the [[monochrome biomorph genome]] by introducing extra genes for color, limb shape (Rectangle, Stick, or Oval), and limb fill type (open, filled).
