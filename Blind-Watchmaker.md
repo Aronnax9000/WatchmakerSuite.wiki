@@ -6,3 +6,5 @@ Blind Watchmaker is a suite of four programs written by Richard Dawkins for his 
 * [[Snailmaker]] generates [[conchomorphs (snails)|Conchomorph (Snail)]].
 
 Dawkins wrote the Blind Watchmaker programs for the [[Classic Macintosh]] using [[THINK Pascal]].
+
+Dawkins included several [[saved animals]].
