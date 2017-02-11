@@ -8,3 +8,11 @@ Blind Watchmaker is a suite of four programs written by Richard Dawkins for his 
 Dawkins wrote the Blind Watchmaker programs for the [[Classic Macintosh]] using [[THINK Pascal]].
 
 Dawkins included several [[saved animals]].
+
+# Second Edition
+
+The Pascal [[Second Edition]], completed in 2015, represents the minimal changes required to compile the original sources using the Free Pascal compiler.
+
+# Third Edition
+
+The planned [[Third Edition]] of Blind Watchmaker, building on the Second Edition, will introduce bug fixes and algorithmic refinements to the Pascal versions running on the classic Macintosh.
