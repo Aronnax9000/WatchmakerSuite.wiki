@@ -7,4 +7,4 @@ Dawkins provided a number of saved animals with each of the four original Blind 
 * [[Monochrome biomorph saved animals]]
 * [[Colour biomorph saved animals]]
 * [[Arthromorph saved animals]]
-* [[Conchomorph (Snail) saved animals]]
+* [[Conchomorph saved animals]]
