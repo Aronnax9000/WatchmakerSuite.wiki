@@ -1,0 +1,1 @@
+Pascal is a programming language developed by Niklaus Wirth. [[Blind Watchmaker]] was written in a flavor of this language, the non-object-oriented dialect of [[THINK Pascal]].
