@@ -27,7 +27,3 @@ Welcome to the WatchmakerSuite wiki!
 ## The Original [[Blind Watchmaker]] Programs for Classic Macintosh
 
 ## [[WatchmakerSuite (Java)]]: A Reference Implementation of Blind Watchmaker in Java
-
-
-# Old
-[[Developer documentation]]
