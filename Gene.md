@@ -8,4 +8,4 @@ The individual genes which comprise this total are smaller. There are some estim
 
 # Genes in Blind Watchmaker
 
-In Blind Watchmaker, genes are represented as numeric values, and values chosen from specialized lists of possible values of a given gene type, such as [['left'- and 'right'-handedness|Handedness (conchomorph)]] for [[conchomorphs|Conchomorph (Snail)]]. Though the information content of a typical biomorph gene is much smaller than that of the genes in living cells, the number of possible values for a biomorph gene is still staggering. 
+In Blind Watchmaker, genes are represented as numeric values, and values chosen from specialized lists of possible values of a given gene type, such as [['left'- and 'right'-handedness|HandednessType]] for [[conchomorphs|Conchomorph (Snail)]]. Though the information content of a typical biomorph gene is much smaller than that of the genes in living cells, the number of possible values for a biomorph gene is still staggering. 
