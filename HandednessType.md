@@ -1,8 +1,8 @@
 HandednessType is a [[custom gene data type]] possessed by [[conchomorphs|Conchomorph (Snail)]] in [[Blind Watchmaker]]. In classic Blind Watchmaker, genes of this type take on one of two values: -1 or 1, corresponding to left and right handed conchomorphs (the data type's definition permits 0 as a legal value, but this value is not used by the program.) In [[WatchmakerSuite (Java)]], HandednessType is an enumeration whose two valid values are Left and Right, corresponding to the -1 and 1 values used in Blind Watchmaker.
 
-# Original Pascal Source
+# Original Pascal Source and Pascal Second Edition
 
-Handedness is defined as an integer range from -1..1 in the file Snails/Global, line 242, as part of the definition of the conchomorph (snail) genome, a Pascal RECORD definition called 'person':
+Handedness is defined as an integer range from -1..1  as part of the definition of the conchomorph (snail) genome, a Pascal RECORD definition called 'person':
  
 	person = RECORD
 			WOpening, DDisplacement, SShape, TTranslation: real;
@@ -10,6 +10,9 @@ Handedness is defined as an integer range from -1..1 in the file Snails/Global, 
 			TranslationGradient, DGradient: real;
 			Handedness: -1..1;
 		END;
+
+
+The definition occurs in the file Snails/Global, line 242 in the original pascal sources, and Snails/unit_snail_types.pas, in the Pascal Second Edition. 
 
 # Pascal Second Edition
 
