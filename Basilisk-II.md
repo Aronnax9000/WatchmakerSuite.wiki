@@ -9,3 +9,5 @@ A virtual System disk has the following features installed:
 * Mac OS 8.1
 * THINK Pascal 4.0.2
 * FileTyper 5.3.1 (Used to change file attributes of incoming Pascal source files so that they are recognized by the THINK Pascal compiler)
+
+The Blind Watchmaker software source code, executables, THINK Pascal project and [[resource files]] are contained in a second virtual disk image called Watchmaker.
