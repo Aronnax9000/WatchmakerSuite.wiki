@@ -2,4 +2,6 @@ THINK Pascal is a flavor of the Pascal programming language, with a compiler and
 
 The Macintosh Pascal dialect of THINK Pascal is supported (in its non-object-oriented mode) by the modern [[Free Pascal]] compiler and is associated [[Lazarus]] IDE.
 
+THINK Pascal source files can have an filename extension of .pas. The file type is TEXT, and the file creator is PJMM.
+
 * [THINK Pascal](http://wiki.freepascal.org/THINK_Pascal) at the Free Pascal wiki.
