@@ -4,4 +4,8 @@ Basilisk II is a software emulator of the [[classic Macintosh]], which runs unde
 
 The setup for Blind Watchmaker work uses the Quadra.rom ROM file. 128 MB of RAM are allocated, which is half the maximum for the Quadra series which were the last and most powerful of the classic Macintosh line. 
 
-[[Mac OS 8.1]] is installed as the operating system for Blind Watchmaker work.
+A virtual System disk has the following features installed:
+
+* Mac OS 8.1
+* THINK Pascal 4.0.2
+* FileTyper 5.3.1 (Used to change file attributes of incoming Pascal source files so that they are recognized by the THINK Pascal compiler)
