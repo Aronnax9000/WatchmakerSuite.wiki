@@ -1,4 +1,4 @@
-Monochrome saved animals are [[monochrome biomorph genome]]s saved to disk by the [[Blind Watchmaker]] program or by its replacement, [[WatchmakerSuite]].
+Monochrome [[saved animals]] are [[monochrome biomorph genome]]s saved to disk by the [[Blind Watchmaker]] program or by its replacement, [[WatchmakerSuite]].
 
 # Blind Watchmaker
 
