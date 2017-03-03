@@ -10,7 +10,7 @@ THINK Pascal source files can have an filename extension of .pas. The file type 
 
 # Data types and serialization
 
-* INTEGER Two bytes, equivalent to Java "short" 
-* REAL 
-* LONGINT Four bytes, equivalent to Java "int"
+* INTEGER Two bytes, equivalent to Java "short".
+* REAL [IEEE 754 "single" floating point](https://en.wikipedia.org/wiki/IEEE_floating_point) 4 bytes.
+* LONGINT Four bytes, equivalent to Java "int".
 * Enumerated Types (one byte each)
