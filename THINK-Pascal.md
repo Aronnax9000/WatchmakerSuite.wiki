@@ -7,3 +7,10 @@ The Macintosh Pascal dialect of THINK Pascal is supported (in its non-object-ori
 THINK Pascal source files can have an filename extension of .pas. The file type is TEXT, and the file creator is PJMM.
 
 * [THINK Pascal](http://wiki.freepascal.org/THINK_Pascal) at the Free Pascal wiki.
+
+# Data types and serialization
+
+* INTEGER Two bytes, equivalent to Java "short" 
+* REAL 
+* LONGINT Four bytes, equivalent to Java "int"
+* Enumerated Types (one byte each)
