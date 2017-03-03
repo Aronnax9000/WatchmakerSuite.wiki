@@ -1,0 +1,1 @@
+Unlike Dawkins' other original species of biomorphs, the [[arthromorph genome]] is variable in length. Each gene consumes 17 bytes.
