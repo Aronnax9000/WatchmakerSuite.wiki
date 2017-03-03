@@ -4,7 +4,7 @@ Welcome to the WatchmakerSuite wiki!
 
 ##[[Different Species of Biomorph]]
 * [[Monochrome biomorph]]
-* [[Color biomorph]]
+* [[Colour biomorph]]
 * [[Arthromorph]]
 * [[Conchomorph (Snail)]]
 * [[Creating new biomorph species]]
