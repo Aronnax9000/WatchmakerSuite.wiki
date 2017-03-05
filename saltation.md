@@ -1,0 +1,1 @@
+Saltation is the process by which a new [[genome]], perhaps populated with a base structure of [[Gene]]s, is assigned a set of values which the new genome does not gain by [[inheritance]], but by the creation of a genome at random: [[the law of higgledy-piggledy]].
