@@ -9,13 +9,13 @@ Welcome to the WatchmakerSuite wiki!
 * [[Conchomorph (Snail)]]
 * [[Creating new biomorph species]]
 
-## [[Viewing modes]]
-* [[Breeding mode]]
-* [[Engineering mode]]
-* [[Pedigree mode]]
-* [[Triangle mode]]
-* [[Album mode]]
-* [[Fossil record mode]]
+## [[Morph view]]s ([[Mode]]s)
+* [[Breeding morph view]]
+* [[Engineering morph view]]
+* [[Pedigree morph view]]
+* [[Triangle morph view]]
+* [[Album morph view]]
+* [[Fossil record morph view]]
 
 ## Understanding Biomorphs
 * The [[Genome]]: the collection of [[genes|Gene]] that control the building of a biomorph's body (its phenotype) by a process of embryology. 
