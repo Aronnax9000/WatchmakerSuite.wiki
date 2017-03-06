@@ -9,7 +9,7 @@ Welcome to the WatchmakerSuite wiki!
 * [[Conchomorph (Snail)]]
 * [[Creating new biomorph species]]
 
-## [[Morph view]]s ([[Mode]]s)
+## [[Morph views]] ([[Modes]])
 * [[Breeding morph view]]
 * [[Engineering morph view]]
 * [[Pedigree morph view]]
