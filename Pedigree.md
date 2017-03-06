@@ -1,1 +1,1 @@
-Pedigree refers to the family tree relationship a [[Morph]] has to another morph, in terms of their shared descent.
+Pedigree refers to the family tree relationship a [[biomorph]] has to others, in terms of their shared descent.
