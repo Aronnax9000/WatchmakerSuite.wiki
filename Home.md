@@ -2,7 +2,7 @@ Welcome to the WatchmakerSuite wiki!
 # User and Developer Guide
 * [[User Guide: Introduction to Blind Watchmaker|User Guide]]
 
-##[[Different Species of Biomorph]]
+## [[Different Species of Biomorph]]
 * [[Monochrome biomorph]]
 * [[Colour biomorph]]
 * [[Arthromorph]]
