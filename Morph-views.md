@@ -1,5 +1,3 @@
-## User guide: Morph Views
-
 (Previous: [[Different Species of biomorph]])
 
 In [[Blind Watchmaker]] and [[WatchmakerSuite]], biomorphs are presented to the user using different viewing modes, here called 'morph views.'
