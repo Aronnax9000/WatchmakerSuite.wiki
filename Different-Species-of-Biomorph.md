@@ -24,4 +24,4 @@ Finally, Dawkins created 'snail biomorphs', or 'conchomorphs'. These biomorphs r
 
 ![Conchomorphs Breeding Grid](https://aronnax9000.github.io/WatchmakerSuite/img/ConchoMorphs.png)
 
-Next: [[Viewing modes]]
+Next: [[Morph views]]
