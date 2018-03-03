@@ -6,7 +6,7 @@ For a general discussion of emulation, see the [[Developer Tutorial]].
 
 The setup for Blind Watchmaker work uses the '1992-03 - 3DC27823 - Quadra 950.ROM' ROM file, released in March of 1992 with the Quadra 950. 256 MB of RAM are allocated, which is half the maximum for the Quadra series which were the last and most powerful of the classic Macintosh line. The processor is the 68040, running at 33 MHz.
 
-The virtual [[System81 (volume)|System81]] volume is 256 MB in size. and has [[Mac OS 8.1]] installed. The [[Watchmaker (volume)|Watchmaker]] is 1024 MB in size and contains: 
+The virtual [[System81|System81 (volume)]] volume is 256 MB in size. and has [[Mac OS 8.1]] installed. The [[Watchmaker|Watchmaker (volume)]] is 1024 MB in size and contains: 
 
 * [[THINK Pascal]] 4.0.2
 * FileTyper 5.3.1 (Used to change file attributes of incoming Pascal source files so that they are recognized by the THINK Pascal compiler)
