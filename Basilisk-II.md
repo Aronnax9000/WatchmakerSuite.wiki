@@ -11,3 +11,9 @@ A virtual System disk has the following features installed:
 * FileTyper 5.3.1 (Used to change file attributes of incoming Pascal source files so that they are recognized by the THINK Pascal compiler)
 
 The Blind Watchmaker software source code, executables, THINK Pascal project and [[resource files]] are contained in a second virtual disk image called Watchmaker.
+
+# Basilisk II Settings
+
+## Ubuntu
+
+[[https://github.com/Aronnax9000/WatchmakerSuite/raw/master/docs/img/basiliskii-settings/ubuntu/basilisk-volumes-settings.png]]
