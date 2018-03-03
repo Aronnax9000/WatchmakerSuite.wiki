@@ -1,8 +1,10 @@
+Development on Blind Watchmaker falls into two categories. The first is active development of the original source code on the original Classical Macintosh platform, which can now be done using the [[Basilisk II]] software emulator. The second is the translation of the original programs into programming languages that can be used to produce versions of Blind Watchmaker which can run on modern computers: presently (2018) the preferred language is Java.
+
 # Watchmaker's Original Architecture: Classic Macintosh (m86k)
 
 Richard Dawkins designed and wrote the original version of the Watchmaker Suite programs using one of the original m68k family of Apple Macintosh computers, introduced in 1984. The programs won't run on any later computer than the very last PowerPC-based Macintosh released in 2005, which was the last to feature a special legacy support mode for original Macintosh programs. 
 
-# Emulation and Virtual Machines
+## Emulation and Virtual Machines
 
 Fortunately for fans of obsolete computer systems, there exist computer emulators. Emulators are pure software applications which simulate the behavior of the hardware of another computer. An emulator runs as an application on a computer which may have completely different hardware. The emulation is exact, right down to simulating the other computer's processor, memory, and firmware. To emulate devices which connect with the outside world, such as keyboards, disk drives, pointing devices, and displays, the emulator does the work of interfacing with the host computer's real-world hardware, its keyboard, disk drives, and so on. 
 
@@ -20,15 +22,30 @@ Nevertheless, whether or not the virtual machine is of the same architecture as 
 
 ## Basilisk II
 
-[[Basilisk II]] is a free, open source emulator of the original m86k Macintosh computer architecture. Versions are available for Windows, Linux, and Mac System X. Basilisk II requires the user to find a copy of the image from a real, Apple-copyrighted, system ROM. The system ROM inside each original Macintosh contained instructions for operating the Macintosh hardware at the lowest level. Different ROM images are used to emulate different models of the original Macintosh. The present work was done using the ROM from the very last model of Macintosh to use the m86k architecture, the Quadra 900/950, and here we may pause to examine the architecture of the Quadra.
+[[Basilisk II]] is a free, open source emulator of the original m86k Macintosh computer architecture. Versions are available for Windows, Linux, and Mac System X. Basilisk II requires the user to find a copy of the image from a real, Apple-copyrighted, system ROM. The system ROM inside each original Macintosh contained instructions for operating the Macintosh hardware at the lowest level. Different ROM images are used to emulate different models of the original Macintosh. The present work was done using the ROM from the very last model of Macintosh to use the m68k architecture, the Quadra 900/950, and here we may pause to examine the architecture of the Quadra.
 
 ## Quadra 950
 
 The last classic Macintosh model sold was the Quadra 950, which debuted March 18, 1992 and was discontinued October 14, 1995. The processor was a Motorola 68040, running at 33MHz, and the system had a maximum capacity of 
-256 MB of RAM. (When I told Richard that I was emulating one, and explained that at the time of its debut the computer cost $7,200, or about 4,200 GBP, he exclaimed, 'I remember coveting a Quadra when they came out.')
+256 MB of RAM. (When I told Richard that I was emulating one, and explained that at the time of its debut the computer cost $7,200, or about 4,200 GBP, he exclaimed, 'I remember coveting a Quadra when they came out.') Aside from a couple of short-lived high performance Macintosh computers with similar architectures, the Quadra 950 was the last computer on which the Blind Watchmaker programs would originally run which is also supported by Basilisk II, and it is the emulated platform chosen for continued development of Blind Watchmaker.
 
-The ROM file used in resuscitating Watchmaker Suite is labelled '1992-03 - 3DC27823 - Quadra 950.ROM'.
+## Mac OS 8.1
+[[Mac OS 8.1]] is the last release of the Macintosh operating system that will run on [[m68k]] based Macintosh computers.
 
-## Basilisk II Emulation Settings
+## THINK Pascal or 
+[[THINK Pascal]] was the Pascal language, compiler and IDE (Integrated Development Environment) chosen by Richard Dawkins for the original development of the Blind Watchmaker programs. The last official release was version 4.0.2.
 
-Taking the configuration pages of the Basilisk II emulator from back-to-front, we begin with the 
+## Macintosh Toolbox
+The [[Macintosh Toolbox]] consists of standard library routines (THINK Pascal procedures and functions) provided by the THINK Pascal compiler or the Macintosh operating system itself. Crucially for Blind Watchmaker development, this includes the [[QuickDraw]] libraries used to draw biomorphs on the display, together with routines to create and manipulate user interface items such as windows, menus, and other widgets. The toolbox is documented in the multi-volume series [[Inside Macintosh]].
+
+## Free Pascal and Lazarus IDE
+[[Free Pascal]] is an open source Pascal compiler for modern operating systems. It is capable of compiling THINK Pascal sources using its MACPAS mode if a few rules are followed. Since Free Pascal does not include the software libraries provided by the THINK Pascal environment or the Macintosh operating system itself, in order to successfully complete a compilation of the original sources on Free Pascal, the Blind Watchmaker project has produced "no operation" function and procedure stubs for all of the software library calls needed by Blind Watchmaker.
+
+## AppleScript
+
+[[AppleScript]] is the native scripting language for [[Mac OS 8.1]]. The Blind Watchmaker project uses an AppleScript to ease the transfer of THINK Pascal source code modules from a host computer (where they may have been edited and compiled using Lazarus IDE and Free Pascal) to the [[Watchmaker]](Watchmaker (volume)) volume in the emulator. 
+
+## File Typer 5.3
+
+[[File Typer 5.3]] is a third-party program which can change the attributes of Macintosh files within [[HFS]] and HFS+ file systems of the type used by the Classic Macintosh. The Blind Watchmaker project uses File Typer to set the attributes of THINK Pascal source code modules so that they conform to the expectations of the THINK Pascal compiler.
+
