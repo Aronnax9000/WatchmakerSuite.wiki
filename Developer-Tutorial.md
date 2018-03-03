@@ -61,4 +61,4 @@ Stuffit is a third-party utility for creating compressed archives of Macintosh [
 
 ## DropDMG
 
-DropDMG is a third-party utility for creating .dmg (disk image) files from files stored on HFS file systems. In order to transfer resource files to an HFS file system under emulation, DropDMG 3.5 can be used on a machine running [[Snow Leopard]], version 10.6.8, the version of OS X which can unpack .sitx files while preserving resource forks.
+DropDMG is a third-party utility for creating .dmg (disk image) files from files stored on HFS file systems. In order to transfer resource files to an HFS file system under emulation, DropDMG 3.5 can be used on a machine running [[Snow Leopard]], version 10.6.8, the version of OS X which can unpack .sitx files while preserving resource forks. This allows for the conversion of Dawkins' final Blind Watchmaker archive from .sitx to .img format. Filesystems in the .img format can be directly mounted as Basilisk II volumes.
