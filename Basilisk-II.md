@@ -2,7 +2,7 @@ Basilisk II is a software emulator of the [[classic Macintosh]], which runs unde
 
 # Emulation setup for [[Blind Watchmaker]]
 
-The setup for Blind Watchmaker work uses the Quadra.rom ROM file. 128 MB of RAM are allocated, which is half the maximum for the Quadra series which were the last and most powerful of the classic Macintosh line. 
+The setup for Blind Watchmaker work uses the '1992-03 - 3DC27823 - Quadra 950.ROM' ROM file, released in March of 1992 with the Quadra 950. 256 MB of RAM are allocated, which is half the maximum for the Quadra series which were the last and most powerful of the classic Macintosh line. The processor is the 68040, running at 33 MHz.
 
 A virtual System disk has the following features installed:
 
