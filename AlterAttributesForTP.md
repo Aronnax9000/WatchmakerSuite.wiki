@@ -1,0 +1,1 @@
+AlterAttributesForTP is used to change the Mac file system attributes for Pascal source code files so that they conform to the expectations of the [[THINK Pascal]] IDE and compiler. The application was created using [[File Typer 5.3]]
