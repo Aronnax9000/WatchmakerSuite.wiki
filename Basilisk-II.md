@@ -1,5 +1,5 @@
-Basilisk II is a software emulator of the [[classic Macintosh]], which runs under Mac OS X, Microsoft Windows, and Linux. The project's home page is located at [[http://basilisk.cebix.net/]]. Binary executables for Basilisk II may be installed from a Linux package repository (if applicable) or provisioned manually from the downloadable builds maintained at the [[https://www.emaculation.com/forum/viewforum.php?f=6]](E-Maculation Forums).
-
+Basilisk II is a software emulator of the [[classic Macintosh]], which runs under Mac OS X, Microsoft Windows, and Linux. The project's home page is located at [[http://basilisk.cebix.net/]]. Binary executables for Basilisk II may be installed from a Linux package repository (if applicable) or provisioned manually from the downloadable builds maintained at the [E-Maculation Forums](https://www.emaculation.com/forum/viewforum.php?f=6).
+[cnn](http://www.cnn.com)
 
 
 # Emulation setup for [[Blind Watchmaker]]
