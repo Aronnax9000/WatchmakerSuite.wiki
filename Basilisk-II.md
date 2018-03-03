@@ -29,5 +29,8 @@ The Blind Watchmaker software source code, executables, THINK Pascal project and
 
 [[https://github.com/Aronnax9000/WatchmakerSuite/raw/master/docs/img/basiliskii-settings/ubuntu/basilisk-memory-misc-settings.png]]
 
+MacOS RAM size is set to 256 MB, the design maximum for the Quadra 950. The March 1992 Quadra 950 ROM image is specified, named '1992-03 - 3DC27823 - Quadra 950.ROM'. The model is set to "Quadra 900 (Mac OS 8.1)" CPU type is set to 68040, the m86k-family processor shipped with the Quadra. 'Don't use CPU when idle' is checked, to prevent the emulator from bogging down the host system, and "Ignore illegal memory accesses' is turned off.
+
 [[https://github.com/Aronnax9000/WatchmakerSuite/raw/master/docs/img/basiliskii-settings/ubuntu/basilisk-jit-settings.png]]
 
+The default settings are used.
