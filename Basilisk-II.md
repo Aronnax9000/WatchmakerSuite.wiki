@@ -1,5 +1,7 @@
 Basilisk II is a software emulator of the [[classic Macintosh]], which runs under Mac OS X, Microsoft Windows, and Linux. The project's home page is located at [[http://basilisk.cebix.net/]]. Binary executables for Basilisk II may be installed from a Linux package repository (if applicable) or provisioned manually from the downloadable builds maintained at the [E-Maculation Forums](https://www.emaculation.com/forum/viewforum.php?f=6).
 
+For a general discussion of emulation, see the [[Developer Tutorial]].
+
 # Basilisk II Emulation setup for Blind Watchmaker
 
 The setup for Blind Watchmaker work uses the '1992-03 - 3DC27823 - Quadra 950.ROM' ROM file, released in March of 1992 with the Quadra 950. 256 MB of RAM are allocated, which is half the maximum for the Quadra series which were the last and most powerful of the classic Macintosh line. The processor is the 68040, running at 33 MHz.
