@@ -30,4 +30,4 @@ Its source code is as follows:
 	
 	`open selection using application file "AlterAttributesForTP" of folder "BlindWatchmaker2ndEdition" of disk "Watchmaker"`
 	
-`end tell`
+  `end tell`
