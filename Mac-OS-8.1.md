@@ -1,0 +1,1 @@
+Mac OS 8.1, released January 19, 1998, is the last released version of the Macintosh operating system that will run on the m86k family of Macintosh computers. 
