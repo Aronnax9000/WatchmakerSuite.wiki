@@ -20,7 +20,7 @@ Nevertheless, whether or not the virtual machine is of the same architecture as 
 
 ## Basilisk II
 
-Basilisk II is a free, open source emulator of the original m86k Macintosh computer architecture. Versions are available for Windows, Linux, and Mac System X. Basilisk II requires the user to find a copy of the image from a real, Apple-copyrighted, system ROM. The system ROM inside each original Macintosh contained instructions for operating the Macintosh hardware at the lowest level. Different ROM images are used to emulate different models of the original Macintosh. The present work was done using the ROM from the very last model of Macintosh to use the m86k architecture, the Quadra 900/950, and here we may pause to examine the architecture of the Quadra.
+[[Basilisk II]] is a free, open source emulator of the original m86k Macintosh computer architecture. Versions are available for Windows, Linux, and Mac System X. Basilisk II requires the user to find a copy of the image from a real, Apple-copyrighted, system ROM. The system ROM inside each original Macintosh contained instructions for operating the Macintosh hardware at the lowest level. Different ROM images are used to emulate different models of the original Macintosh. The present work was done using the ROM from the very last model of Macintosh to use the m86k architecture, the Quadra 900/950, and here we may pause to examine the architecture of the Quadra.
 
 ## Quadra 950
 
