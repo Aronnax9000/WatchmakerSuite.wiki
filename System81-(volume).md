@@ -1,0 +1,1 @@
+System81 is the virtual disk volume used as a startup disk for the [[Basilisk II]] emulator. It consists of a working copy of [[Mac OS 8.1]], the last release of the Mac OS operating system for the [[m86k]] family of Macintosh computers.
