@@ -29,6 +29,6 @@ The last classic Macintosh model sold was the Quadra 950, which debuted March 18
 
 The ROM file used in resuscitating Watchmaker Suite is labelled '1992-03 - 3DC27823 - Quadra 950.ROM'.
 
-## Basilisk II on Linux
+## Basilisk II Emulation Settings
 
-Many Linux distributions have packages
+Taking the configuration pages of the Basilisk II emulator from back-to-front, we begin with the 
