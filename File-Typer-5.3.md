@@ -1,0 +1,1 @@
+File Typer 5.3 is a Mac OS application used to change the file system attributes of Macintosh files. It is needed to create [[AlterAttributesForTP]], which is used to alter the file system attributes of [[THINK Pascal]] source code files created on the hosting machine for import into the emulated Macintosh file system.
