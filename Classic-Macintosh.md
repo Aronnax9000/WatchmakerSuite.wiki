@@ -10,4 +10,4 @@ The flavor of Pascal supported by THINK Pascal (though not its object oriented s
 
 # Emulation
 
-[[BasiliskII]] is a free-open source emulator for the Classic Macintosh platform.
+[[Basilisk II]] is a free-open source emulator for the Classic Macintosh platform, and is used for development in the original build and execution environment for Blind Watchmaker.
