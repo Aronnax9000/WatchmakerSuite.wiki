@@ -23,11 +23,19 @@ Here the virtual hard disk images are specified. The startup disk is listed firs
 
 [[https://github.com/Aronnax9000/WatchmakerSuite/raw/master/docs/img/basiliskii-settings/ubuntu/basilisk-scsi-settings.png]]
 
+SCSI emulation is not needed by the Watchmaker project, so no settings are enabled.
+
 [[https://github.com/Aronnax9000/WatchmakerSuite/raw/master/docs/img/basiliskii-settings/ubuntu/basilisk-graphics-sound-settings.png]]
+
+The Basilisk II binary chosen for the Watchmaker project is the 'Windowed' build, versus the 'Full Screen' build. Video Type is set to 'Window', Refresh Rate is set to 10 Hz, width is 1024 (the maximum) and height is 768 (also the maximum.) Disable sound output is off, and the sound device settings are set to their defaults on Linux.
 
 [[https://github.com/Aronnax9000/WatchmakerSuite/raw/master/docs/img/basiliskii-settings/ubuntu/basilisk-keyboard-mouse-settings.png]]
 
+Keyboard and mouse settings are the defaults.
+
 [[https://github.com/Aronnax9000/WatchmakerSuite/raw/master/docs/img/basiliskii-settings/ubuntu/basilisk-serial-network-settings.png]]
+
+Serial and network settings are the default.
 
 [[https://github.com/Aronnax9000/WatchmakerSuite/raw/master/docs/img/basiliskii-settings/ubuntu/basilisk-memory-misc-settings.png]]
 
