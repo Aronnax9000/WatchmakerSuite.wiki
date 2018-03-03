@@ -25,8 +25,10 @@ The Blind Watchmaker software source code, executables, THINK Pascal project and
 
 [[https://github.com/Aronnax9000/WatchmakerSuite/raw/master/docs/img/basiliskii-settings/ubuntu/basilisk-jit-settings.png]]
 
+[[https://github.com/Aronnax9000/WatchmakerSuite/raw/master/docs/img/basiliskii-settings/ubuntu/basilisk-serial-network-settings.png]]
+
+
 [[https://github.com/Aronnax9000/WatchmakerSuite/raw/master/docs/img/basiliskii-settings/ubuntu/basilisk-keyboard-mouse-settings.png]]
 
 [[https://github.com/Aronnax9000/WatchmakerSuite/raw/master/docs/img/basiliskii-settings/ubuntu/basilisk-memory-misc-settings.png]]
 
-[[https://github.com/Aronnax9000/WatchmakerSuite/raw/master/docs/img/basiliskii-settings/ubuntu/basilisk-serial-network-settings.png]]
