@@ -1,6 +1,6 @@
 Development on Blind Watchmaker falls into two categories. The first is active development of the original source code on the original Classical Macintosh platform, which can now be done using the [[Basilisk II]] software emulator. The second is the translation of the original programs into programming languages that can be used to produce versions of Blind Watchmaker which can run on modern computers: presently (2018) the preferred language is Java.
 
-# Watchmaker's Original Architecture: Classic Macintosh (m86k)
+# Classic Macintosh (m86k) Development
 
 Richard Dawkins designed and wrote the original version of the Watchmaker Suite programs using one of the original m68k family of Apple Macintosh computers, introduced in 1984. The programs won't run on any later computer than the very last PowerPC-based Macintosh released in 2005, which was the last to feature a special legacy support mode for original Macintosh programs. 
 
@@ -62,3 +62,4 @@ Stuffit is a third-party utility for creating compressed archives of Macintosh [
 ## DropDMG
 
 DropDMG is a third-party utility for creating .dmg (disk image) files from files stored on HFS file systems. In order to transfer resource files to an HFS file system under emulation, DropDMG 3.5 can be used on a machine running [[Snow Leopard]], version 10.6.8, the version of OS X which can unpack .sitx files while preserving resource forks. This allows for the conversion of Dawkins' final Blind Watchmaker archive from .sitx to .img format. Filesystems in the .img format can be directly mounted as Basilisk II volumes.
+
