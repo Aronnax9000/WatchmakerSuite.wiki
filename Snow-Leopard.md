@@ -1,0 +1,1 @@
+Snow Leopard is the name of Mac OS X 10.6. The last revision was 10.6.8, which added support for the Apple Store.
