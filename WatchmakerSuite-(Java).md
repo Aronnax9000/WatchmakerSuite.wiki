@@ -18,6 +18,8 @@ the number of installed Java virtual machines at the time of release;</li>
 
 The Java implementation divides source code into a number of Eclipse projects. 
 
+* docs contains documentation and original Pascal source files, together with the Pascal Second Edition of Blind Watchmaker for the Classic Macintosh
+
 * Watchmaker contains Java classes which are not specific either to a particular graphical user interface library, or to any specific species of [[biomorph]].
 
 * WatchmakerDawkinsMorphs contains Java classes which implement the genomes and embryologies of the four original species of biomorph created by Richard Dawkins himself for the original Blind Watchmaker programs.
