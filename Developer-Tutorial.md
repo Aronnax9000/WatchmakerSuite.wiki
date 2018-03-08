@@ -70,3 +70,4 @@ DropDMG is a third-party utility for creating .dmg (disk image) files from files
 
 The WatchmakerSuite project has produced a reference implementation of the original Blind Watchmaker programs written in the [[Java]] programming language using the [[Eclipse]] Integrated Development Environment.
 
+See [[WatchmakerSuite (Java)]] for an introductory discussion of the Java port of Blind Watchmaker.
