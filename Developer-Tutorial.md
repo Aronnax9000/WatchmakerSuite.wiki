@@ -29,10 +29,10 @@ Nevertheless, whether or not the virtual machine is of the same architecture as 
 The last classic Macintosh model sold was the [[Quadra 950]], which debuted March 18, 1992 and was discontinued October 14, 1995. The processor was a Motorola 68040, running at 33MHz, and the system had a maximum capacity of 
 256 MB of RAM. (When I told Richard that I was emulating one, and explained that at the time of its debut the computer cost $7,200, or about 4,200 GBP, he exclaimed, 'I remember coveting a Quadra when they came out.') Aside from a couple of short-lived high performance Macintosh computers with similar architectures, the Quadra 950 was the last computer on which the Blind Watchmaker programs would originally run which is also supported by Basilisk II, and it is the emulated platform chosen for continued development of Blind Watchmaker.
 
-## Mac OS 8.1
+## Mac OS
 [[Mac OS 8.1]] is the last release of the Macintosh operating system that will run on [[m68k]] based Macintosh computers.
 
-## THINK Pascal 4.0.2
+## THINK Pascal
 [[THINK Pascal]] was the Pascal language, compiler and IDE (Integrated Development Environment) chosen by Richard Dawkins for the original development of the Blind Watchmaker programs. The last official release was version 4.0.2. 
 
 In his original development work, Richard Dawkins used the previous point release of THINK Pascal, version 4.0.1. His copy of THINK Pascal included the update installer required to bring his THINK Pascal installation to the latest official version, 4.0.2, but there is no evidence that Dawkins ever installed it. This update has been installed for continuing development of Blind Watchmaker in the Classic Macintosh environment.
@@ -62,4 +62,8 @@ Stuffit is a third-party utility for creating compressed archives of Macintosh [
 ## DropDMG
 
 DropDMG is a third-party utility for creating .dmg (disk image) files from files stored on HFS file systems. In order to transfer resource files to an HFS file system under emulation, DropDMG 3.5 can be used on a machine running [[Snow Leopard]], version 10.6.8, the version of OS X which can unpack .sitx files while preserving resource forks. This allows for the conversion of Dawkins' final Blind Watchmaker archive from .sitx to .img format. Filesystems in the .img format can be directly mounted as Basilisk II volumes.
+
+# Java Development
+
+The WatchmakerSuite project has produced a reference implementation of the original Blind Watchmaker programs written in the [[Java]] programming language using the [[Eclipse]] Integrated Development Environment.
 
